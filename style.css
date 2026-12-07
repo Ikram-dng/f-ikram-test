@@ -1,8 +1,10 @@
 /* ================= RESET & ROOT VARIABLES ================= */
 :root {
-  --bg-dark: #090a1a;
-  --bg-header: #181736;
-  --bg-band: #221d48;
+  --bg-dark: #06050d;
+  --bg-header: #141029;
+  --bg-frame: rgba(24, 14, 48, 0.72);
+  --frame-border: rgba(139, 108, 245, 0.28);
+  --divider-glow: rgba(159, 138, 232, 0.45);
   --purple-primary: #665bc4;
   --purple-light: #7c71db;
   --purple-glow: rgba(115, 103, 240, 0.75);
@@ -25,12 +27,36 @@ html {
   scroll-padding-top: var(--header-height);
 }
 
+/* Animated Black-to-Purple Gradient Across Whole Page */
 body {
   font-family: 'Poppins', sans-serif;
   background-color: var(--bg-dark);
+  background-image: linear-gradient(
+    135deg,
+    #05040a 0%,
+    #140929 28%,
+    #28104a 52%,
+    #120824 76%,
+    #05040a 100%
+  );
+  background-size: 320% 320%;
+  background-attachment: fixed;
+  animation: blackPurpleFlow 16s ease-in-out infinite;
   color: var(--text-white);
   line-height: 1.6;
   overflow-x: hidden;
+}
+
+@keyframes blackPurpleFlow {
+  0% {
+    background-position: 0% 25%;
+  }
+  50% {
+    background-position: 100% 75%;
+  }
+  100% {
+    background-position: 0% 25%;
+  }
 }
 
 img {
@@ -61,8 +87,8 @@ a {
   left: 0;
   width: 100%;
   height: var(--header-height);
-  background-color: rgba(24, 23, 54, 0.96);
-  backdrop-filter: blur(8px);
+  background-color: rgba(20, 16, 41, 0.92);
+  backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(124, 113, 219, 0.25);
   z-index: 1000;
 }
@@ -158,7 +184,7 @@ a {
   padding: calc(var(--header-height) + 48px) 0 64px;
   display: flex;
   align-items: center;
-  background: radial-gradient(circle at 25% 50%, #161838 0%, var(--bg-dark) 70%);
+  background: transparent;
 }
 
 .hero-grid {
@@ -234,9 +260,32 @@ a {
   box-shadow: 0 12px 28px rgba(124, 113, 219, 0.55);
 }
 
+/* ================= SUBTLE SECTION DIVIDER ================= */
+.section-divider {
+  width: 100%;
+  padding: 12px 0;
+  background: transparent;
+}
+
+.divider-line {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(139, 108, 245, 0) 0%,
+    rgba(139, 108, 245, 0.35) 22%,
+    rgba(159, 138, 232, 0.55) 50%,
+    rgba(139, 108, 245, 0.35) 78%,
+    rgba(139, 108, 245, 0) 100%
+  );
+  box-shadow: 0 0 10px var(--divider-glow);
+}
+
 /* ================= MY CREATIONS SECTION ================= */
 .creations-section {
-  padding: 80px 0 60px;
+  padding: 72px 0 60px;
+  background: transparent;
 }
 
 .section-title {
@@ -351,6 +400,7 @@ a {
   inset: 0;
   width: 100%;
   height: 100%;
+
   border: 0;
 }
 
@@ -374,9 +424,25 @@ a {
   font-weight: 700;
 }
 
-/* ================= ABOUT ME SECTION ================= */
+/* ================= ABOUT ME SECTION & FRAMES ================= */
 .about-section {
-  padding-top: 70px;
+  padding: 70px 0 80px;
+  background: transparent;
+}
+
+/* Gaya frame rounded + border halus + bayangan lembut */
+.frame-card {
+  background-color: var(--bg-frame);
+  border: 1px solid var(--frame-border);
+  border-radius: 18px;
+  padding: 36px 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(6px);
+}
+
+.about-frame-main .section-title {
+  margin-bottom: 28px;
 }
 
 /* Kiri: Slider 3 gambar (1.5s) | Kanan: Video Resume */
@@ -386,7 +452,7 @@ a {
   gap: 32px;
   align-items: center;
   max-width: 960px;
-  margin: 0 auto 44px;
+  margin: 0 auto 36px;
 }
 
 .about-slider-box {
@@ -428,7 +494,6 @@ a {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  margin-bottom: 54px;
 }
 
 .about-bio {
@@ -447,12 +512,11 @@ a {
   font-weight: 700;
 }
 
-/* Educational & Extracurricular 2-Column Grid */
+/* Educational & Extracurricular 2-Column Grid + Timeline Connector Line */
 .resume-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 48px;
-  margin-bottom: 64px;
 }
 
 .resume-heading {
@@ -468,14 +532,19 @@ a {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 22px;
 }
 
 .timeline-list li {
   position: relative;
-  padding-left: 24px;
+  padding-left: 26px;
+  padding-bottom: 24px;
 }
 
+.timeline-list li:last-child {
+  padding-bottom: 0;
+}
+
+/* Dot penanda */
 .timeline-list li::before {
   content: "";
   position: absolute;
@@ -485,6 +554,24 @@ a {
   height: 11px;
   border-radius: 50%;
   background-color: var(--purple-primary);
+  box-shadow: 0 0 8px rgba(124, 113, 219, 0.65);
+  z-index: 2;
+}
+
+/* Garisan menegak halus menyambungkan antara dot */
+.timeline-list li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 20px;
+  bottom: 2px;
+  width: 1.5px;
+  background: linear-gradient(
+    180deg,
+    rgba(124, 113, 219, 0.65) 0%,
+    rgba(124, 113, 219, 0.25) 100%
+  );
+  z-index: 1;
 }
 
 .timeline-list h4 {
@@ -502,10 +589,6 @@ a {
 }
 
 /* Personal Skills Grid (Hover sahaja, tidak boleh ditekan) */
-.skills-block {
-  margin-bottom: 70px;
-}
-
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -553,10 +636,9 @@ a {
   color: var(--text-white);
 }
 
-/* Soft Skills & Language Band */
-.soft-skills-band {
-  background-color: var(--bg-band);
-  padding: 56px 0;
+/* Soft Skills & Language inside Frame 4 */
+.soft-skills-frame {
+  margin-bottom: 0;
 }
 
 .soft-skills-grid {
@@ -591,7 +673,7 @@ a {
 
 /* ================= FOOTER / CONTACT ================= */
 .site-footer {
-  background-color: var(--bg-dark);
+  background: transparent;
   padding: 68px 0 76px;
   text-align: center;
 }
@@ -789,6 +871,15 @@ a {
     gap: 18px;
   }
 
+  .section-divider {
+    padding: 8px 0;
+  }
+
+  .frame-card {
+    padding: 24px 18px;
+    border-radius: 14px;
+  }
+
   .media-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 14px;
@@ -841,6 +932,11 @@ a {
   .card-label {
     font-size: 0.78rem;
   }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 
   .skills-grid {
     grid-template-columns: repeat(2, 1fr);
