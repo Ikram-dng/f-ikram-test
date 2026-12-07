@@ -60,6 +60,13 @@
     </div>
   </section>
 
+	<!-- ================= SECTION DIVIDER (HERO & MY CREATION) ================= -->
+  <div class="section-divider" aria-hidden="true">
+    <div class="container">
+      <span class="divider-line"></span>
+    </div>
+  </div>
+	
   <!-- ================= MY CREATIONS SECTION ================= -->
   <section id="my-creation" class="creations-section">
     <div class="container">
@@ -373,197 +380,202 @@
     </div>
   </section>
 
-  <!-- ================= ABOUT ME SECTION ================= -->
+<!-- ================= ABOUT ME SECTION ================= -->
   <section id="about-me" class="about-section">
     <div class="container">
-      <h2 class="section-title glow-text">ABOUT ME</h2>
 
-      <!-- Kiri: 3 Gambar Auto-Slider (1.5s) | Kanan: Video Resume YouTube Direct Play -->
-      <div class="about-top-media">
-        <div class="about-slider-box">
-          <img src="img/about-me-1.png" alt="Fahmi Ikram Photo 1" class="about-slide active">
-          <img src="img/about-me-2.png" alt="Fahmi Ikram Photo 2" class="about-slide">
-          <img src="img/about-me-3.png" alt="Fahmi Ikram Photo 3" class="about-slide">
+      <!-- FRAME 1: ABOUT ME (TITLE HINGGA AYAT) -->
+      <div class="frame-card about-frame-main">
+        <h2 class="section-title glow-text">ABOUT ME</h2>
+
+        <!-- Kiri: 3 Gambar Auto-Slider (1.5s) | Kanan: Video Resume YouTube Direct Play -->
+        <div class="about-top-media">
+          <div class="about-slider-box">
+            <img src="img/about-me-1.png" alt="Fahmi Ikram Photo 1" class="about-slide active">
+            <img src="img/about-me-2.png" alt="Fahmi Ikram Photo 2" class="about-slide">
+            <img src="img/about-me-3.png" alt="Fahmi Ikram Photo 3" class="about-slide">
+          </div>
+
+          <div class="video-resume-card">
+            <div class="video-embed">
+              <!-- Gantikan YOUTUBE_VIDEO_RESUME_ID dengan ID video YouTube sebenar -->
+              <iframe
+                src="https://www.youtube.com/embed/YOUTUBE_VIDEO_RESUME_ID"
+                title="Video Resume - Fahmi Ikram"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="video-label">
+              <strong>Video Resume</strong>
+            </div>
+          </div>
         </div>
 
-        <div class="video-resume-card">
-          <div class="video-embed">
-            <!-- Gantikan YOUTUBE_VIDEO_RESUME_ID dengan ID video YouTube sebenar -->
-            <iframe
-              src="https://www.youtube.com/embed/YOUTUBE_VIDEO_RESUME_ID"
-              title="Video Resume - Fahmi Ikram"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen>
-            </iframe>
+        <div class="about-intro">
+          <div class="about-bio">
+            <p>
+              HELLO! MY NAME IS <span class="highlight">FAHMI IKRAM</span>. I AM SOMEONE WHO ENJOYS EXPLORING CREATIVITY,
+              EXPRESSING IDEAS, AND TURNING IMAGINATION INTO VISUAL CONTENT.
+            </p>
+            <p>
+              I HAVE A STRONG INTEREST IN <span class="highlight">CREATIVE MEDIA</span>, PARTICULARLY
+              <span class="highlight">VIDEO EDITING</span>, <span class="highlight">PHOTOGRAPHY</span>,
+              <span class="highlight">GRAPHIC DESIGN</span>, AND <span class="highlight">VISUAL CONTENT CREATION</span>.
+              I ENJOY EXPLORING NEW IDEAS, EXPERIMENTING WITH DIFFERENT STYLES, AND CONTINUOUSLY IMPROVING MY CREATIVE SKILLS.
+              MY GOAL IS TO GAIN MORE EXPERIENCE, DEVELOP MY ABILITIES, AND CREATE MEANINGFUL VISUAL WORK.
+            </p>
+            <p>
+              I AM CURRENTLY A STUDENT OF <span class="highlight">DIPLOMA IN DIGITAL MEDIA COMMUNICATION TECHNOLOGY</span>,
+              WHERE I CONTINUE TO DEVELOP MY KNOWLEDGE, CREATIVITY, AND SKILLS IN MEDIA PRODUCTION.
+            </p>
           </div>
-          <div class="video-label">
-            <strong>Video Resume</strong>
+        </div>
+      </div>
+
+   <!-- FRAME 2: EDUCATIONAL BACKGROUND & EXTRACURRICULAR -->
+      <div class="frame-card resume-frame">
+        <div class="resume-grid">
+          <div class="resume-col">
+            <h3 class="resume-heading">Educational Background</h3>
+            <ul class="timeline-list">
+              <li>
+                <h4>Diploma in Digital Media Communications Technology</h4>
+                <p>UNIVERSITI TEKNOLOGI MARA (UITM), ALOR GAJAH, MELAKA</p>
+                <p>CURRENT CGPA 3.31</p>
+                <p>2025 - PRESENT</p>
+              </li>
+              <li>
+                <h4>Pre-Diploma in Commerce</h4>
+                <p>UNIVERSITI TEKNOLOGI MARA (UITM), MACHANG, KELANTAN</p>
+                <p>CGPA 3.9</p>
+                <p>2024 - 2025</p>
+              </li>
+              <li>
+                <h4>Sijil Pelajaran Malaysia (SPM)</h4>
+                <p>MAAHAD TAQADDUM MAARIF (MTQM), PASIR TUMBOH, KELANTAN</p>
+                <p>2A-, 1B, 3C+</p>
+                <p>LCCI ACCOUNTING CERTIFICATE</p>
+                <p>2023</p>
+              </li>
+              <li>
+                <h4>Ujian Pencapaian Sekolah Rendah (UPSR)</h4>
+                <p>SEKOLAH KEBANGSAAN SERI KOTA (SKSK), KOTA BHARU, KELANTAN</p>
+                <p>2A</p>
+                <p>2018</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="resume-col">
+            <h3 class="resume-heading">Extracurricular</h3>
+            <ul class="timeline-list">
+              <li>
+                <h4>Discover, Empower, Volunteer, Inspire (D.I.V.E 2.0)</h4>
+                <p>HEAD PROTOCOL BUREAU (NOVEMBER)</p>
+                <p>JUNIOR CREW OF EVENT MANAGEMENT BUREAU (JANUARY)</p>
+                <p>2026</p>
+              </li>
+              <li>
+                <h4>Seni Rakan Budaya (SERAYA)</h4>
+                <p>TECHNICAL CREW</p>
+                <p>&bull; MALAM GALA TERAKHIR (NOV 2025)</p>
+                <p>&bull; MAXIMUS ANNUAL GRAND MEETING (DEC 2025)</p>
+                <p>&bull; SOUTHERN ZONE THEATRE FESTIVAL (JUNE 2026)</p>
+                <p>&bull; MORE</p>
+                <p>2025 - 2026</p>
+              </li>
+              <li>
+                <h4>School Media Body (Redaksi MTQM)</h4>
+                <p>HEAD EDITOR</p>
+                <p>2023</p>
+              </li>
+              <li>
+                <h4>Young Entrepreneurs Club (Tunas Niaga)</h4>
+                <p>HEAD OF ENTREPRENEURSHIP UNIT (2023)</p>
+                <p>2022 - 2023</p>
+              </li>
+              <li>
+                <h4>Disciplinary Committee</h4>
+                <p>SECRETARY - HIGH COUNCIL (2023)</p>
+                <p>HEAD OF HYGIENE &amp; ENVIRONMENT BUREAU (2022)</p>
+                <p>2020 - 2023</p>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
 
-      <div class="about-intro">
-        <div class="about-bio">
-          <p>
-            HELLO! MY NAME IS <span class="highlight">FAHMI IKRAM</span>. I AM SOMEONE WHO ENJOYS EXPLORING CREATIVITY,
-            EXPRESSING IDEAS, AND TURNING IMAGINATION INTO VISUAL CONTENT.
-          </p>
-          <p>
-            I HAVE A STRONG INTEREST IN <span class="highlight">CREATIVE MEDIA</span>, PARTICULARLY
-            <span class="highlight">VIDEO EDITING</span>, <span class="highlight">PHOTOGRAPHY</span>,
-            <span class="highlight">GRAPHIC DESIGN</span>, AND <span class="highlight">VISUAL CONTENT CREATION</span>.
-            I ENJOY EXPLORING NEW IDEAS, EXPERIMENTING WITH DIFFERENT STYLES, AND CONTINUOUSLY IMPROVING MY CREATIVE SKILLS.
-            MY GOAL IS TO GAIN MORE EXPERIENCE, DEVELOP MY ABILITIES, AND CREATE MEANINGFUL VISUAL WORK.
-          </p>
-          <p>
-            I AM CURRENTLY A STUDENT OF <span class="highlight">DIPLOMA IN DIGITAL MEDIA COMMUNICATION TECHNOLOGY</span>,
-            WHERE I CONTINUE TO DEVELOP MY KNOWLEDGE, CREATIVITY, AND SKILLS IN MEDIA PRODUCTION.
-          </p>
-        </div>
-      </div>
+      <!-- FRAME 3: PERSONAL SKILLS (HOVER SAHAJA, TIDAK BOLEH DITEKAN) -->
+      <div class="frame-card skills-frame">
+        <div class="skills-block">
+          <h3 class="subsection-title">Personal Skills</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/canva-logo.png" alt="Canva"></div>
+              <span class="skill-level">ADVANCE</span>
+            </div>
 
-      <!-- EDUCATIONAL BACKGROUND & EXTRACURRICULAR -->
-      <div class="resume-grid">
-        <div class="resume-col">
-          <h3 class="resume-heading">Educational Background</h3>
-          <ul class="timeline-list">
-            <li>
-              <h4>Diploma in Digital Media Communications Technology</h4>
-              <p>UNIVERSITI TEKNOLOGI MARA (UITM), ALOR GAJAH, MELAKA</p>
-              <p>CURRENT CGPA 3.15</p>
-              <p>2025 - PRESENT</p>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/cc-logo.png" alt="CapCut"></div>
+              <span class="skill-level">ADVANCE</span>
+            </div>
 
-            </li>
-            <li>
-              <h4>Pre-Diploma in Commerce</h4>
-              <p>UNIVERSITI TEKNOLOGI MARA (UITM), MACHANG, KELANTAN</p>
-              <p>CGPA 3.9</p>
-              <p>2024 - 2025</p>
-            </li>
-            <li>
-              <h4>Sijil Pelajaran Malaysia (SPM)</h4>
-              <p>MAAHAD TAQADDUM MAARIF (MTQM), PASIR TUMBOH, KELANTAN</p>
-              <p>2A-, 1B, 3C+</p>
-              <p>LCCI ACCOUNTING CERTIFICATE</p>
-              <p>2023</p>
-            </li>
-            <li>
-              <h4>Ujian Pencapaian Sekolah Rendah (UPSR)</h4>
-              <p>SEKOLAH KEBANGSAAN SERI KOTA (SKSK), KOTA BHARU, KELANTAN</p>
-              <p>2A</p>
-              <p>2018</p>
-            </li>
-          </ul>
-        </div>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/ps-logo.png" alt="Adobe Photoshop"></div>
+              <span class="skill-level">ADVANCE</span>
+            </div>
 
-        <div class="resume-col">
-          <h3 class="resume-heading">Extracurricular</h3>
-          <ul class="timeline-list">
-            <li>
-              <h4>Discover, Empower, Volunteer, Inspire (D.I.V.E 2.0)</h4>
-              <p>HEAD PROTOCOL BUREAU (NOVEMBER)</p>
-              <p>JUNIOR CREW OF EVENT MANAGEMENT BUREAU (JANUARY)</p>
-              <p>2026</p>
-            </li>
-            <li>
-              <h4>Seni Rakan Budaya (SERAYA)</h4>
-              <p>TECHNICAL CREW</p>
-              <p>• MALAM GALAU TERAKHIR (NOV 2025)</p>
-              <p>• MAXIMUS ANNUAL GRAND MEETING (DEC 2025)</p>
-              <p>• SOUTHERN ZONE THEATRE FESTIVAL (JUNE 2026)</p>
-              <p>• MORE</p>
-              <p>2025 - 2026</p>
-            </li>
-            <li>
-              <h4>School Media Body (Redaksi MTQM)</h4>
-              <p>HEAD EDITOR</p>
-              <p>2023</p>
-            </li>
-            <li>
-              <h4>Young Entrepreneurs Club (Tunas Niaga)</h4>
-              <p>HEAD OF ENTREPRENEURSHIP UNIT (2023)</p>
-              <p>2022 - 2023</p>
-            </li>
-            <li>
-              <h4>Disciplinary Committee</h4>
-              <p>SECRETARY - HIGH COUNCIL (2023)</p>
-              <p>HEAD OF HYGIENE &amp; ENVIRONMENT BUREAU (2022)</p>
-              <p>2020 - 2023</p>
-            </li>
-          </ul>
-        </div>
-      </div>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/pr-logo.webp" alt="Adobe Premiere Pro"></div>
+              <span class="skill-level">ADVANCE</span>
+            </div>
 
-      <!-- PERSONAL SKILLS (HOVER SAHAJA, TIDAK BOLEH DITEKAN) -->
-      <div class="skills-block">
-        <h3 class="subsection-title">Personal Skills</h3>
-        <div class="skills-grid">
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/canva-logo.png" alt="Canva"></div>
-            <span class="skill-level">ADVANCE</span>
-          </div>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/davinci-logo.png" alt="DaVinci Resolve"></div>
+              <span class="skill-level">INTERMEDIATE</span>
+            </div>
 
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/cc-logo.png" alt="CapCut"></div>
-            <span class="skill-level">ADVANCE</span>
-          </div>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/an-logo.webp" alt="Adobe Animate"></div>
+              <span class="skill-level">BASIC</span>
+            </div>
 
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/ps-logo.png" alt="Adobe Photoshop"></div>
-            <span class="skill-level">ADVANCE</span>
-          </div>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/id-logo.webp" alt="Adobe InDesign"></div>
+              <span class="skill-level">BASIC</span>
+            </div>
 
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/pr-logo.webp" alt="Adobe Premiere Pro"></div>
-            <span class="skill-level">ADVANCE</span>
-          </div>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/ae-logo.webp" alt="Adobe After Effects"></div>
+              <span class="skill-level">BASIC</span>
+            </div>
 
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/davinci-logo.png" alt="DaVinci Resolve"></div>
-            <span class="skill-level">INTERMEDIATE</span>
-          </div>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/ai-logo.webp" alt="Adobe Illustrator"></div>
+              <span class="skill-level">BASIC</span>
+            </div>
 
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/an-logo.webp" alt="Adobe Animate"></div>
-            <span class="skill-level">BASIC</span>
-          </div>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/dw-logo.webp" alt="Adobe Dreamweaver"></div>
+              <span class="skill-level">BASIC</span>
+            </div>
 
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/id-logo.webp" alt="Adobe InDesign"></div>
-            <span class="skill-level">BASIC</span>
-          </div>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/ue-logo.png" alt="Unreal Engine"></div>
+              <span class="skill-level">BASIC</span>
+            </div>
 
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/ae-logo.webp" alt="Adobe After Effects"></div>
-            <span class="skill-level">BASIC</span>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/ai-logo.webp" alt="Adobe Illustrator"></div>
-            <span class="skill-level">BASIC</span>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/dw-logo.webp" alt="Adobe Dreamweaver"></div>
-            <span class="skill-level">BASIC</span>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/ue-logo.png" alt="Unreal Engine"></div>
-            <span class="skill-level">BASIC</span>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-icon"><img src="img/Logo/maya-logo.png" alt="Autodesk Maya"></div>
-            <span class="skill-level">BASIC</span>
+            <div class="skill-item">
+              <div class="skill-icon"><img src="img/Logo/maya-logo.png" alt="Autodesk Maya"></div>
+              <span class="skill-level">BASIC</span>
+            </div>
           </div>
         </div>
       </div>
-    </div>
 
-    <!-- SOFT SKILLS & LANGUAGE BAND -->
-    <div class="soft-skills-band">
-      <div class="container">
+      <!-- FRAME 4: SOFT SKILLS & LANGUAGE -->
+      <div class="frame-card soft-skills-frame">
         <h3 class="subsection-title glow-text">Soft Skills &amp; Language</h3>
         <div class="soft-skills-grid">
           <ul class="soft-list">
@@ -579,6 +591,7 @@
           </ul>
         </div>
       </div>
+
     </div>
   </section>
 
